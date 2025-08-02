@@ -1,0 +1,9 @@
+OrderID,CustomerName,Product,Category,Price,Quantity,OrderDate,City
+1001,jahid Hasan,laptop,Electronics,850.5,1,2021-05-12,Dhaka
+1002,Mary jane,,Electronics,,2,2021-06-01,Chittagong
+1003,Ali Khan,smartphone,,600.0,NaN,2021-06-14,Khulna
+1004,,Tablet,Electronics,350.0,1,,Barisal
+1005,tania Rahman,shirt,Fashion,45.0,2,2021-07-02,
+1006,Mehedi Hasan,,Fashion,NaN,1,2021-07-15,Rajshahi
+1007,Sadia amin,Headphone,Electronics,NaN,1,2021-07-20,Dhaka
+1008,Unknown,Camera,Electronics,550.0,NaN,2021-08-01,Dhaka
